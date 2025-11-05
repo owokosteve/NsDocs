@@ -1,0 +1,22 @@
+<div class="flex h-100 g1">
+
+  <ng-container *ngTemplateOutlet="leftPanel"></ng-container>
+  <ng-container *ngTemplateOutlet="centerPanel"></ng-container>
+  <ng-container *ngTemplateOutlet="rightPanel"></ng-container>
+</div>
+
+<ng-template #centerPanel>
+    <div class="flex-auto glass h-100">
+        <ejs-tab id="element" heightAdjustMode="Fill">
+            <e-tabitems>
+                <e-tabitem>
+                    <ng-template #headerText>
+                        <div>
+                            Profile
+                        </div>
+                    </ng-template>
+                </e-tabitem>
+            </e-tabitems>
+        </ejs-tab>
+    </div>
+</ng-template>
